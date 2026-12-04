@@ -1,0 +1,14 @@
+[
+  {
+    "host": "scanme.nmap.org",
+    "port": 22,
+    "service": "ssh",
+    "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"
+  },
+  {
+    "host": "scanme.nmap.org",
+    "port": 80,
+    "service": "http",
+    "banner": "HTTP/1.1 200 OK\r"
+  }
+]
